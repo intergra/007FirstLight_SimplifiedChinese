@@ -1,0 +1,14 @@
+# Release assets and locally extracted patches
+/dist/
+*.zip
+*.rpkg
+/Runtime/
+/packagedefinition.txt
+
+# Local development checkout data
+/inputs/
+/build/
+/source/
+/review/
+/guardian/
+/state/
