@@ -12,7 +12,7 @@
 
 ## Download / 下载
 
-本 Mod 适用于 **Windows Steam 版《007：初露锋芒》**。请在 [Releases](https://github.com/intergra/007FirstLight_SimplifiedChinese/releases) 页面确认支持的游戏版本，再从 **Assets** 下载以下安装包。
+请在 [Releases](https://github.com/intergra/007FirstLight_SimplifiedChinese/releases) 页面的 **Assets** 中下载以下安装包。
 
 ```text
 007FirstLight_SimplifiedChinese.zip
@@ -89,14 +89,14 @@
 
 ## Updating / 更新方法
 
-请先卸载旧版，再按上述步骤安装与当前游戏版本匹配的 Mod。游戏更新后，请勿用旧版资源清单覆盖新版文件。
+更新 Mod 时，请先按下方步骤卸载，再重新安装。
 
 ## Uninstallation / 卸载方法
 
 1. 退出游戏，移除本 Mod 添加的 `Runtime/chunk0patch80.rpkg` 和 `Runtime/chunk1patch80.rpkg`。
 2. 恢复原版资源清单。
-   - 如果游戏版本未变且有备份，将安装前备份的 `packagedefinition.txt` 放回 `Runtime` 文件夹。
-   - 如果游戏已更新或没有同版本备份，在 Steam 中选择“属性” → “已安装文件” → “验证游戏文件的完整性”。
+   - 如果安装 Mod 后游戏没有更新，将安装前备份的 `packagedefinition.txt` 放回 `Runtime` 文件夹。
+   - 如果游戏已更新或没有备份，请在 Steam 中选择“属性” → “已安装文件” → “验证游戏文件的完整性”。
 3. 确认 `licenses/LICENSE` 属于本 Mod 后再移除，保留其他 Mod 的文件。
 
 ## Credits / 制作信息与许可
